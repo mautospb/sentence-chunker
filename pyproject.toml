@@ -1,0 +1,10 @@
+[project]
+name = "sentence-chunker"
+version = "0.1.0"
+description = "Sentence-aware overlapping text chunker"
+authors = [{ name = "Joao Ramos" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+chunker = "chunker:main"
